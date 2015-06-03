@@ -35,7 +35,8 @@ A modular, extensible framework for building clinical applications in a collabor
 * [Design Mode](http://www.carewebframework.org/tutorials/design_mode/index.html)
 
 ### Papers and Presentations
-* 2015 VistA Community Meeting: The CareWeb Framework - An Update: [Slides](http://www.carewebframework.org/documentation/vcm-010715.pptx)
+* 2015 VistA Community Meeting: The CareWeb Framework - An Update (June): [Slides](http://www.carewebframework.org/documentation/vcm-060315.pptx)
+* 2015 VistA Community Meeting: The CareWeb Framework - An Update (January): [Slides](http://www.carewebframework.org/documentation/vcm-010715.pptx)
 * 2014 Open Health News: Composable Software, Collaborative Development, and the CareWeb
 Framework: [Article](http://www.openhealthnews.com/articles/2014/composable-software-collaborative-development-and-careweb-framework)
 * 2014 OSEHRA Open Source Summit: Composable Software, Collaborative Development, and the CareWeb
