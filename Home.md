@@ -29,6 +29,7 @@ A modular, extensible framework for building clinical applications in a collabor
 ### Documentation
 * [Roadmap](http://www.carewebframework.org/documentation/CWF_Roadmap.pptx)
 * [Getting Started](https://github.com/carewebframework/carewebframework-core/blob/master/README.md)
+* [The CareWeb Framework Developer Guide (version 4.0)](http://www.carewebframework.org/documentation/CWF_Developer_Guide-4.0.pdf)
 * [The CareWeb Framework Developer Guide (version 3.1)](http://www.carewebframework.org/documentation/CWF_Developer_Guide-3.1.pdf)
 * [The CareWeb Framework Developer Guide (version 3.0)](http://www.carewebframework.org/documentation/CWF_Developer_Guide-3.0.pdf)
 
