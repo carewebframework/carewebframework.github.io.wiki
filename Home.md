@@ -19,6 +19,7 @@ A modular, extensible framework for building clinical applications in a collabor
 * [carewebframework-highcharts](https://github.com/carewebframework/carewebframework-highcharts) – ZK component wrapper for the [Highcharts](http://www.highcharts.com/) JavaScript charting library.
 * [carewebframework-rpms](https://github.com/carewebframework/carewebframework-rpms) – Domain adapter for the Indian Health Service [RPMS](http://www.ihs.gov/rpms/) electronic health record.
 * [carewebframework-vista](https://github.com/carewebframework/carewebframework-vista) – Domain adapter for the Veterans Health Administration [VistA](http://www.ehealth.va.gov/VistA.asp) electronic health record.
+* [carewebframework-web](https://github.com/carewebframework/carewebframework-web) – This is a web UI framework based on web sockets and Spring MVC that will replace ZK in future development work.
 
 ### Documentation
 * [Roadmap](http://www.carewebframework.org/documentation/CWF_Roadmap.pptx)
