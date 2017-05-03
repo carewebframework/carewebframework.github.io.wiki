@@ -16,13 +16,7 @@ A modular, extensible framework for building clinical applications in a collabor
 * [carewebframework-core](https://github.com/carewebframework/carewebframework-core) – These are the core CWF components upon which all other projects depend.
 * [carewebframework-icons](https://github.com/carewebframework/carewebframework-icons) – Icon collections from various third-party sources packaged for use by the CWF.
 * [carewebframework-themes](https://github.com/carewebframework/carewebframework-themes) – Bootstrap-based themes from various third-party sources packaged for use by the CWF.
-* [carewebframework-chm](https://github.com/carewebframework/carewebframework-chm) – Enables CWF help subsystem to display [HTML Help](https://en.wikipedia.org/wiki/Microsoft_Compiled_HTML_Help)-formatted help content.
-* [carewebframework-ohj](https://github.com/carewebframework/carewebframework-ohj) – Enables CWF help subsystem to display [Oracle Help for Java](http://www.oracle.com/technetwork/topics/index-083946.html)-formatted help content.
 * [carewebframework-highcharts](https://github.com/carewebframework/carewebframework-highcharts) – ZK component wrapper for the [Highcharts](http://www.highcharts.com/) JavaScript charting library.
-* [carewebframework-smart](https://github.com/carewebframework/carewebframework-smart) – Supports the integration of [SMART](https://smartplatforms.org/) plugins into the CWF.
-* [carewebframework-cal](https://github.com/carewebframework/carewebframework-cal) – Clinical Abstraction Layer for CWF allows building components in an implementation-independent fashion.
-* [carewebframework-fhir](https://github.com/carewebframework/carewebframework-fhir) – [FHIR](http://hl7.org/implement/standards/fhir/) integration for the CWF.
-* [carewebframework-openmrs](https://github.com/carewebframework/carewebframework-openmrs) – Domain adapter for the [OpenMRS](http://openmrs.org/) electronic health record.
 * [carewebframework-rpms](https://github.com/carewebframework/carewebframework-rpms) – Domain adapter for the Indian Health Service [RPMS](http://www.ihs.gov/rpms/) electronic health record.
 * [carewebframework-vista](https://github.com/carewebframework/carewebframework-vista) – Domain adapter for the Veterans Health Administration [VistA](http://www.ehealth.va.gov/VistA.asp) electronic health record.
 
