@@ -32,17 +32,18 @@ A modular, extensible framework for building clinical applications in a collabor
 * [Design Mode](http://www.carewebframework.org/tutorials/design_mode/index.html)
 
 ### Papers and Presentations
-* 2017 VistA Community Meeting: VistA on FHIR (March): [Slides](http://www.carewebframework.org/documentation/vcm-2017-03-17.pptx)
+* 2017 VistA Community Meeting: The CareWeb Framework (March): [Slides](http://www.carewebframework.org/documentation/vcm-2017-03-17-cwf.pptx)
+* 2017 VistA Community Meeting: VistA on FHIR (March): [Slides](http://www.carewebframework.org/documentation/vcm-2017-03-17-fhir.pptx)
 * 2016 VistA Community Meeting: The VA Innovation Project:  Bringing RPMS Meaningful Use to VistA (January): [Slides](http://www.carewebframework.org/documentation/vcm-2016-01-11.pptx) and [Abstract](http://www.carewebframework.org/documentation/vcm-2016-01-11.pdf)
-* 2015 OSEHRA Open Source Summit: Network Services for VistA (July): [Slides](http://www.carewebframework.org/documentation/osehra-netserv-070115.pptx) and [Abstract](http://www.carewebframework.org/documentation/osehra-netserv-070115.pdf)
-* 2015 OSEHRA Open Source Summit: VistA on FHIR (July): [Slides](http://www.carewebframework.org/documentation/osehra-fhir-070115.pptx) and [Abstract](http://www.carewebframework.org/documentation/osehra-fhir-070115.pdf)
-* 2015 VistA Community Meeting: The CareWeb Framework - An Update (June): [Slides](http://www.carewebframework.org/documentation/vcm-060315.pptx)
-* 2015 VistA Community Meeting: The CareWeb Framework - An Update (January): [Slides](http://www.carewebframework.org/documentation/vcm-010715.pptx)
+* 2015 OSEHRA Open Source Summit: Network Services for VistA (July): [Slides](http://www.carewebframework.org/documentation/osehra-2015-07-01-netserv.pptx) and [Abstract](http://www.carewebframework.org/documentation/osehra-2015-07-01-netserv.pdf)
+* 2015 OSEHRA Open Source Summit: VistA on FHIR (July): [Slides](http://www.carewebframework.org/documentation/osehra-2015-07-01-fhir.pptx) and [Abstract](http://www.carewebframework.org/documentation/osehra-2015-07-01-fhir.pdf)
+* 2015 VistA Community Meeting: The CareWeb Framework - An Update (June): [Slides](http://www.carewebframework.org/documentation/vcm-2015-06-03.pptx)
+* 2015 VistA Community Meeting: The CareWeb Framework - An Update (January): [Slides](http://www.carewebframework.org/documentation/vcm-2015-01-07.pptx)
 * 2014 Open Health News: Composable Software, Collaborative Development, and the CareWeb
 Framework: [Article](http://www.openhealthnews.com/articles/2014/composable-software-collaborative-development-and-careweb-framework)
 * 2014 OSEHRA Open Source Summit: Composable Software, Collaborative Development, and the CareWeb
-Framework: [Slides](http://www.carewebframework.org/documentation/osehra-090214.pptx)
-* 2014 VistA Community Meeting: The CareWeb Framework - A Platform for Collaboration and Innovation: [Slides](http://www.carewebframework.org/documentation/vcm-062014.pptx)
+Framework: [Slides](http://www.carewebframework.org/documentation/osehra-2014-09-02.pptx)
+* 2014 VistA Community Meeting: The CareWeb Framework - A Platform for Collaboration and Innovation: [Slides](http://www.carewebframework.org/documentation/vcm-2014-06-20.pptx)
 * 2014 International Journal of Medical Informatics: Regenstrief Institute's Medical Gopher: a next-generation homegrown electronic medical record system: [Article](http://www.ncbi.nlm.nih.gov/pubmed/24373714)
 * 2013 VISTA Expo & Symposium: The Main Architectural Principles Responsible for the Successes of VueCentric and CareWeb: [Paper](http://www.carewebframework.org/documentation/CWF_Evolution.pdf)
 * 2013 AMIA Fall Symposium: Regenstrief Institute's Gopher CPOE System - 2013 Update: Advances in CDS and Provider Collaboration: [Slides](http://www.carewebframework.org/documentation/AMIA_Presentation_2013.pptx)
