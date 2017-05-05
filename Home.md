@@ -53,7 +53,7 @@ Framework: [Slides](http://www.carewebframework.org/documentation/osehra-2014-09
 * 2010 AMIA Fall Symposium: Regenstrief Reloaded: The Regenstrief Medical Record System: [Slides](http://www.carewebframework.org/documentation/AMIA_Presentation_2010.pptx) and [Video](http://www.carewebframework.org/documentation/AMIA_Demo_Video_2010.mov)
 
 ### Sample Apps
-* [CWF test harness web app] (http://www.carewebframework.org/downloads/cwf-testharness.zip) – Standalone test harness application.
+* [CWF test harness web app](http://www.carewebframework.org/downloads/cwf-testharness.zip) – Standalone test harness application.
 * [VistA sample web app](http://www.carewebframework.org/downloads/cwf-vista.zip) – Standalone web app preconfigured to run against the [WorldVistA EHR database](http://sourceforge.net/projects/worldvista-ehr).
 * [RPMS sample web app](http://www.carewebframework.org/downloads/cwf-rpms.zip) – Standalone web app preconfigured to run against the [RPMS FOIA GOLDB database](http://sourceforge.net/projects/foiarpms).
 
