@@ -54,7 +54,7 @@ Framework: [Slides](http://www.carewebframework.org/documentation/osehra-2014-09
 
 ### Sample Apps
 * [CWF test harness web app] (http://www.carewebframework.org/downloads/cwf-testharness.zip) – Standalone test harness application.
-* [VistA sample web app](http://www.carewebframework.org/downloads/cwf-vista.zip) – Standalone web app preconfigured to run against the [WorldVistA EHR database](http://sourceforge.net/projects/worldvista-ehr/files/WorldVistA_EHR_2.0/WVEHR-2.0-Release-2.11-Cache.zip/download).
+* [VistA sample web app](http://www.carewebframework.org/downloads/cwf-vista.zip) – Standalone web app preconfigured to run against the [WorldVistA EHR database](http://sourceforge.net/projects/worldvista-ehr).
 * [RPMS sample web app](http://www.carewebframework.org/downloads/cwf-rpms.zip) – Standalone web app preconfigured to run against the [RPMS FOIA GOLDB database](http://sourceforge.net/projects/foiarpms).
 
 ### Other Links
