@@ -42,7 +42,7 @@ A modular, extensible framework for building clinical applications in a collabor
 * 2014 Open Health News: Composable Software, Collaborative Development, and the CareWeb
 Framework: [Article](http://www.openhealthnews.com/articles/2014/composable-software-collaborative-development-and-careweb-framework)
 * 2014 OSEHRA Open Source Summit: Composable Software, Collaborative Development, and the CareWeb
-Framework: [Slides](http://www.carewebframework.org/documentation/osehra-2014-09-02.pptx)
+Framework: [Slides](http://www.carewebframework.org/documentation/osehra-2014-09-02-cwf.pptx) and [Paper] (http://www.carewebframework.org/documentation/osehra-2014-09-02-cwf.pdf)
 * 2014 VistA Community Meeting: The CareWeb Framework - A Platform for Collaboration and Innovation: [Slides](http://www.carewebframework.org/documentation/vcm-2014-06-20.pptx)
 * 2014 International Journal of Medical Informatics: Regenstrief Institute's Medical Gopher: a next-generation homegrown electronic medical record system: [Article](http://www.ncbi.nlm.nih.gov/pubmed/24373714)
 * 2013 VISTA Expo & Symposium: The Main Architectural Principles Responsible for the Successes of VueCentric and CareWeb: [Paper](http://www.carewebframework.org/documentation/CWF_Evolution.pdf)
