@@ -3,8 +3,8 @@ A modular, extensible framework for building clinical applications in a collabor
 
 * [Spring Framework](http://www.springsource.org) – Manages lifecycle, scope, and discovery of shared services and plugins. 
 * [Spring Security](http://docs.spring.io/spring-security/site/index.html) – Provides flexible methods for user authentication and authorization. 
-* [ZK Framework](http://zkoss.org) – Provides a rich, web-based user interface, but with a programming paradigm that more closely approximates that of thick client development. 
-* [JQuery](http://jquery.org) – A widely used JavaScript library upon which the ZK framework is built. 
+* [Fujion Framework](http://fujion.org) – Provides a rich, web-based user interface, but with a programming experience that more closely approximates that of thick client development. 
+* [JQuery](http://jquery.org) – A widely used JavaScript library upon which the Fujion Framework is built. 
 * [JQuery UI](http://jqueryui.com/) – A library of user interface extensions built upon JQuery.
 * [Bootstrap](http://getbootstrap.com/) – A library for creating and consuming custom themes.
 * [Apache Commons Libraries](http://commons.apache.org) – Provide a number of useful general-purpose functions. 
@@ -14,9 +14,6 @@ A modular, extensible framework for building clinical applications in a collabor
 
 ### Projects
 * [carewebframework-core](https://github.com/carewebframework/carewebframework-core) – These are the core CWF components upon which all other projects depend.
-* [carewebframework-icons](https://github.com/carewebframework/carewebframework-icons) – Icon collections from various third-party sources packaged for use by the CWF.
-* [carewebframework-themes](https://github.com/carewebframework/carewebframework-themes) – Bootstrap-based themes from various third-party sources packaged for use by the CWF.
-* [carewebframework-highcharts](https://github.com/carewebframework/carewebframework-highcharts) – ZK component wrapper for the [Highcharts](http://www.highcharts.com/) JavaScript charting library.
 * [carewebframework-rpms](https://github.com/carewebframework/carewebframework-rpms) – Domain adapter for the Indian Health Service [RPMS](http://www.ihs.gov/rpms/) electronic health record.
 * [carewebframework-vista](https://github.com/carewebframework/carewebframework-vista) – Domain adapter for the Veterans Health Administration [VistA](http://www.ehealth.va.gov/VistA.asp) electronic health record.
 * [carewebframework-hspc](https://bitbucket.org/account/user/hspconsortium/projects/CWEB) – A collaboration with the Healthcare Services Platform Consortium (HSPC) using CWF to build clinical applications based on healthcare standards.
