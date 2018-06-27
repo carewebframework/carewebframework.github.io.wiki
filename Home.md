@@ -16,7 +16,6 @@ A modular, extensible framework for building clinical applications in a collabor
 * [carewebframework-core](https://github.com/carewebframework/carewebframework-core) – These are the core CWF components upon which all other projects depend.
 * [carewebframework-rpms](https://github.com/carewebframework/carewebframework-rpms) – Domain adapter for the Indian Health Service [RPMS](http://www.ihs.gov/rpms/) electronic health record.
 * [carewebframework-vista](https://github.com/carewebframework/carewebframework-vista) – Domain adapter for the Veterans Health Administration [VistA](http://www.ehealth.va.gov/VistA.asp) electronic health record.
-* [carewebframework-hspc](https://bitbucket.org/account/user/hspconsortium/projects/CWEB) – A collaboration with the Healthcare Services Platform Consortium (HSPC) using CWF to build clinical applications based on healthcare standards.
 
 ### Documentation
 * [Roadmap](http://www.carewebframework.org/documentation/CWF_Roadmap.pptx)
