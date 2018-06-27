@@ -55,4 +55,3 @@ Framework: [Slides](http://www.carewebframework.org/documentation/osehra-2014-09
 
 ### Other Links
 * [Regenstrief Center for Biomedical Informatics](http://www.regenstrief.org/cbmi/)
-* [CareWeb Framework Blog](http://blog.carewebframework.org) (currently inactive)
